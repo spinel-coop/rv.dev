@@ -16,7 +16,7 @@ lto = "fat"
 fastly = "0.13.2"
 hmac = "0.12"
 serde = { version = "1", features = ["derive"] }
-sha2 = "0.10"
+sha2 = "0.11"
 time = "0.3"
 
 [dev-dependencies]
